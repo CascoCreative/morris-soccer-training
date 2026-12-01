@@ -40,9 +40,12 @@ ul.plain li:first-child{border-top:1px solid var(--line)}
 .price{font-weight:400;color:var(--grass)}
 .lead{max-width:60ch;margin-bottom:20px}
 .banner{display:block;width:100%;height:clamp(240px,45vw,480px);object-fit:cover;object-position:42% 50%}
-.about{display:grid;gap:32px;align-items:start}
-@media(min-width:760px){.about{grid-template-columns:260px 1fr}}
-.about img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:6px;display:block}
+.about{display:grid;grid-template-columns:130px 1fr;gap:20px;align-items:start;margin-bottom:28px}
+@media(min-width:760px){.about{grid-template-columns:220px 1fr;gap:36px}}
+.about img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 8%;border-radius:6px;display:block}
+.profile-link{display:inline-block;color:var(--grass);font-weight:500}
+.video{position:relative;aspect-ratio:16/9;max-width:720px;margin-top:8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 footer{background:var(--grass-dark);color:#d8d0d1;padding:56px 0 40px}
 footer h2{color:var(--chalk);font-size:2.4rem;margin-bottom:12px}
 footer a{color:var(--accent)}
@@ -73,14 +76,15 @@ small{display:block;margin-top:40px;color:#8e8587}
       <div class="about">
         <img src="headshot.jpg" alt="Ryan Morris in his Union College soccer jersey" width="800" height="1200">
         <div>
-      <p class="lead">I play NCAA Division III soccer and coach youth players. My training focuses on technical development, tactical understanding, position-specific skills, ball mastery, and confidence.</p>
+          <p class="lead">I play NCAA Division III soccer and coach youth players. My training focuses on technical development, tactical understanding, position-specific skills, ball mastery, and confidence.</p>
+          <a class="profile-link" href="https://unionathletics.com/sports/mens-soccer/roster/ryan-morris/39022" target="_blank" rel="noopener">View my Union Athletics profile &rarr;</a>
+        </div>
+      </div>
       <div class="stats" role="list" aria-label="College playing record">
         <div class="stat" role="listitem"><b>29</b>games played</div>
         <div class="stat" role="listitem"><b>24</b>games started</div>
         <div class="stat" role="listitem"><b>2,000+</b>minutes</div>
         <div class="stat" role="listitem"><b>1</b>goal</div>
-      </div>
-        </div>
       </div>
     </div>
   </section>
@@ -98,13 +102,23 @@ small{display:block;margin-top:40px;color:#8e8587}
   <section id="services">
     <div class="wrap">
       <h2>Services</h2>
-      <p class="lead">Position-specific training for youth players of all ages.</p>
+      <p class="lead">Position-specific training for youth players of all ages. I'm flexible on location and happy to meet near you.</p>
       <ul class="plain services">
         <li><span>Individual sessions</span><span class="price">$40 per session</span></li>
         <li><span>Group sessions</span><span class="price">$20 per person</span></li>
         <li><span>Film review</span><span class="price">Varies, usually added to a session</span></li>
         <li><span>College recruiting advising</span><span class="price">Varies, usually added to a session</span></li>
+        <li><span>Highlight video editing</span><span class="price">$50 per video</span></li>
       </ul>
+    </div>
+  </section>
+  <section id="highlights">
+    <div class="wrap">
+      <h2>Highlight videos</h2>
+      <p class="lead">I edit highlight videos for players building a recruiting profile. This is one I made and edited for myself during my own recruiting process.</p>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/LEbZ-WEw_Oo" title="Sample soccer highlight video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
     </div>
   </section>
 </main>
