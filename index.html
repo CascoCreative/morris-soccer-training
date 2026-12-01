@@ -1,138 +1,476 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morris Soccer Training | Private Soccer Coaching in Portland, Maine</title>
-<meta name="description" content="Private and small-group soccer training focused on technical development, tactical understanding, position-specific skills, ball mastery, and confidence. Portland, Maine and vicinity.">
+<title>Morris Soccer Training | Private Soccer Training in Portland, Maine</title>
+<meta name="description" content="Private individual and small-group soccer training for ages 8-16 in Portland, Maine and nearby areas. Book a session with Morris Soccer Training.">
+<meta property="og:title" content="Morris Soccer Training | Portland, Maine">
+<meta property="og:description" content="Private individual and small-group soccer training for ages 8-16 in Portland, Maine and nearby areas.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="action.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--grass:#6b1426;--grass-dark:#0b0b0c;--chalk:#f7f4f3;--line:#ddd3d4;--ink:#161213;--accent:#f3e3e6}
-*{box-sizing:border-box;margin:0}
+:root{
+  color-scheme:dark;
+  --bg:oklch(0.13 0.008 20);
+  --fg:oklch(0.985 0 0);
+  --card:oklch(0.18 0.012 20);
+  --primary:oklch(0.4 0.15 20);
+  --primary-hover:oklch(0.45 0.15 20);
+  --muted:oklch(0.78 0.012 20);
+  --border:oklch(1 0 0 / 14%);
+  --input:oklch(1 0 0 / 24%);
+  --ring:oklch(0.68 0.17 18);
+  --maroon-bright:oklch(0.68 0.17 18);
+  --maroon-deep:oklch(0.27 0.1 20);
+  --destructive:oklch(0.72 0.18 28);
+  --display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --sans:"Barlow",ui-sans-serif,system-ui,sans-serif;
+  --radius:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--chalk);line-height:1.6;font-size:18px}
-h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;font-weight:700}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-header.hero{background:var(--grass);color:var(--chalk);padding:72px 0 80px;position:relative;overflow:hidden}
-header.hero::after{content:"";position:absolute;right:-120px;top:50%;width:420px;height:420px;margin-top:-210px;border:3px solid rgba(246,244,238,.14);border-radius:50%}
-header.hero .wrap{position:relative;z-index:1}
-.hero h1{font-size:clamp(3rem,11vw,6rem);margin-bottom:12px}
-.hero p.tag{font-size:1.25rem;max-width:34ch;margin-bottom:8px;color:#f0e2e4}
-.hero p.loc{color:var(--accent);font-weight:500;margin-bottom:28px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:14px 24px;border-radius:6px;font-weight:500;text-decoration:none;font-size:1rem}
-.btn.primary{background:var(--accent);color:var(--ink)}
-.btn.ghost{border:2px solid var(--chalk);color:var(--chalk)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-section{padding:64px 0;border-bottom:1px solid var(--line)}
-section h2{font-size:2.4rem;margin-bottom:24px;color:var(--grass)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:8px;border:2px solid var(--grass)}
-.stat{padding:18px;border-right:2px solid var(--grass);border-bottom:2px solid var(--grass);margin:0 -2px -2px 0}
-.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:2.2rem;color:var(--grass)}
-.two{display:grid;gap:40px}
-@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
-ul.plain{list-style:none;padding:0}
-ul.plain li{padding:14px 0;border-bottom:1px solid var(--line)}
-ul.plain li:first-child{border-top:1px solid var(--line)}
-.services li{font-size:1.2rem;font-weight:500;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.price{font-weight:400;color:var(--grass)}
-.lead{max-width:60ch;margin-bottom:20px}
-.banner{display:block;width:100%;height:clamp(240px,45vw,480px);object-fit:cover;object-position:42% 50%}
-.about{display:grid;grid-template-columns:100px 1fr;gap:18px;align-items:start;margin-bottom:28px}
-@media(min-width:760px){.about{grid-template-columns:170px 1fr;gap:28px}}
-.about img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 8%;border-radius:6px;display:block}
-.profile-link{display:inline-block;color:var(--grass);font-weight:500}
-.video{position:relative;aspect-ratio:16/9;max-width:720px;margin-top:8px;background:#000;border-radius:6px;overflow:hidden}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-footer{background:var(--grass-dark);color:#d8d0d1;padding:56px 0 40px}
-footer h2{color:var(--chalk);font-size:2.4rem;margin-bottom:12px}
-footer a{color:var(--accent)}
-footer .btn.ghost{margin-top:16px}
-small{display:block;margin-top:40px;color:#8e8587}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+.display{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.025em}
+.eyebrow{font-family:var(--display);font-size:.875rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--maroon-bright)}
+.anchor{scroll-margin-top:6rem}
+:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.025em;text-decoration:none;border:1px solid transparent;border-radius:var(--radius);cursor:pointer;transition:background .15s,color .15s;color:var(--fg);background:var(--primary)}
+.btn:hover{background:var(--primary-hover)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn-sm{height:2.25rem;padding:0 .75rem;font-size:1rem}
+.btn-lg{height:3.5rem;padding:0 2rem;font-size:1.25rem;box-shadow:0 14px 40px -14px color-mix(in oklab,var(--primary) 70%,transparent)}
+.btn-outline{background:transparent;border-color:var(--input);box-shadow:none}
+.btn-outline:hover{background:oklch(0.25 0.035 20)}
+.btn-block{height:3rem;width:100%;font-size:1.125rem}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:oklch(0.13 0.008 20 / 95%);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border-bottom:1px solid var(--border)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;height:3.5rem}
+.brand{font-family:var(--display);font-size:1.25rem;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand span{color:var(--maroon-bright)}
+.bar-right{display:flex;align-items:center;gap:1.5rem;flex-shrink:0}
+.nav-desktop{display:none;gap:1.5rem}
+.nav-desktop a,.nav-mobile a{font-family:var(--display);font-weight:600;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .15s}
+.nav-desktop a{font-size:1rem;letter-spacing:.05em}
+.nav-desktop a:hover,.nav-mobile a:hover{color:var(--fg)}
+.nav-mobile{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--border)}
+.nav-mobile a{padding:.625rem 0;text-align:center;font-size:.875rem;letter-spacing:.1em}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background-image:linear-gradient(160deg,var(--maroon-deep) 0%,var(--bg) 62%)}
+.hero-stripes{position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,transparent 0 46px,color-mix(in oklab,var(--fg) 4%,transparent) 46px 48px)}
+.hero-inner{position:relative;padding-top:3rem;padding-bottom:2.5rem}
+.hero h1{font-size:3.25rem;text-wrap:balance}
+.hero p.sub{margin-top:1.25rem;font-size:1.125rem;color:oklch(0.985 0 0 / 85%)}
+.hero-actions{margin-top:2rem;display:flex;flex-direction:column;gap:.75rem}
+.hero-photo{position:relative;aspect-ratio:3/2}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:38% center;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 30%);mask-image:linear-gradient(to bottom,transparent 0%,black 30%)}
+
+/* Sections */
+section.block{border-top:1px solid var(--border)}
+.pad{padding-top:4rem;padding-bottom:4rem}
+h2.title{font-size:3rem;margin-top:.75rem}
+
+/* About */
+#about{background:var(--card)}
+.about-grid{display:grid;gap:2.5rem}
+.headshot{margin:0 auto;width:100%;max-width:20rem;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--border);border-radius:var(--radius)}
+h3.sub{font-family:var(--display);font-size:1.875rem;font-weight:800;text-transform:uppercase;line-height:1;letter-spacing:-.025em}
+.stats{margin-top:1.25rem;display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+.stat{display:flex;flex-direction:column-reverse;justify-content:flex-end;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:.75rem}
+.stat dt{margin-top:.25rem;font-size:.875rem;line-height:1.35;color:var(--muted)}
+.stat dd{font-family:var(--display);font-size:3rem;font-weight:800;line-height:1;color:var(--maroon-bright)}
+.roster{display:inline-block;margin-top:1.25rem;font-weight:600;color:var(--maroon-bright);text-decoration:underline;text-underline-offset:4px}
+.roster:hover{color:var(--fg)}
+.youth{margin-top:1.25rem;display:grid;gap:1.25rem}
+.youth li{border-left:4px solid var(--primary);padding-left:1rem}
+.youth h4{font-family:var(--display);font-size:1.25rem;font-weight:700;text-transform:uppercase;letter-spacing:.025em}
+.youth p{margin-top:.25rem;color:oklch(0.985 0 0 / 85%)}
+
+/* Services */
+.services{margin-top:2.5rem;display:grid;gap:1rem}
+.service{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--radius);padding:1.5rem}
+.service svg{width:1.75rem;height:1.75rem;color:var(--maroon-bright)}
+.service h3{margin-top:1rem;font-family:var(--display);font-size:1.5rem;font-weight:700;text-transform:uppercase;line-height:1.15}
+.price{margin-top:.5rem;font-family:var(--display);font-size:2.25rem;font-weight:800;line-height:1}
+.service p.detail{margin-top:.75rem;color:var(--muted)}
+.service.video{display:grid;gap:1.5rem}
+.video-frame{aspect-ratio:16/9;overflow:hidden;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg)}
+.video-frame iframe{width:100%;height:100%;border:0}
+.area{margin-top:2rem;display:flex;align-items:flex-start;gap:.75rem;font-size:1.125rem}
+.area svg{margin-top:.25rem;width:1.25rem;height:1.25rem;flex-shrink:0;color:var(--maroon-bright)}
+
+/* Contact */
+.contact-grid{display:grid;gap:2.5rem}
+.contact-intro{margin-top:1rem;font-size:1.125rem;color:oklch(0.985 0 0 / 85%)}
+.rows{margin-top:2rem;display:grid;gap:1.25rem}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:1rem}
+.ico{display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:var(--radius);background:var(--primary)}
+.ico svg{width:1.25rem;height:1.25rem}
+.row .lbl{display:block;font-family:var(--display);font-size:.875rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.row .val{display:block;font-size:1.125rem;font-weight:500;word-break:break-word}
+.row a{text-decoration:none}
+.row a:hover{text-decoration:underline}
+
+/* Form */
+form{display:grid;gap:1.25rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.25rem}
+.field{display:grid;gap:.5rem}
+label{font-size:.875rem;font-weight:600}
+label .opt{font-weight:400;color:var(--muted)}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:1rem;color:var(--fg);background:var(--bg);border:1px solid var(--input);border-radius:var(--radius);padding:.5rem .75rem}
+input[type=text],input[type=email],input[type=tel]{height:3rem}
+textarea{resize:vertical;min-height:8rem}
+input:focus,textarea:focus{outline:2px solid var(--ring);outline-offset:0;border-color:var(--ring)}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--destructive)}
+.phone-age{display:grid;grid-template-columns:minmax(0,1fr) 7rem;gap:1rem}
+.err{font-size:.875rem;font-weight:500;color:var(--destructive)}
+.err:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-error{font-size:.875rem;font-weight:500;color:var(--destructive)}
+.sent{display:none;flex-direction:column;align-items:flex-start;gap:1rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem}
+.sent svg{width:2.5rem;height:2.5rem;color:var(--maroon-bright)}
+.sent h3{font-family:var(--display);font-size:1.875rem;font-weight:700;text-transform:uppercase;line-height:1}
+.sent p{color:var(--muted)}
+.sent .btn{height:2.5rem;padding:0 1rem;font-size:1rem}
+
+footer{border-top:1px solid var(--border);background:var(--card)}
+footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.875rem;color:var(--muted)}
+
+/* Tablet and up */
+@media (min-width:640px){
+  .wrap{padding:0 1.5rem}
+  .btn-sm{padding:0 1rem}
+  .hero-inner{padding-top:5rem;padding-bottom:3.5rem}
+  .hero h1{font-size:4.5rem}
+  .hero p.sub{font-size:1.25rem}
+  .hero-actions{flex-direction:row}
+  .pad{padding-top:6rem;padding-bottom:6rem}
+  h2.title{font-size:3.75rem}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .stat{padding:1rem}
+  .stat dd{font-size:2.25rem}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .service.video{grid-column:span 2;grid-template-columns:1fr 1fr;align-items:center}
+  form{padding:2rem}
+}
+@media (min-width:768px){
+  .nav-desktop{display:flex}
+  .nav-mobile{display:none}
+  .anchor{scroll-margin-top:4rem}
+  .about-grid{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:3.5rem;align-items:start}
+  .headshot{max-width:none}
+  .contact-grid{grid-template-columns:1fr 1fr;gap:3.5rem}
+}
+@media (min-width:1024px){
+  .services{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{padding-top:7rem;padding-bottom:8rem}
+  .hero-text{max-width:30rem}
+  .hero-photo{position:absolute;top:0;bottom:0;right:0;left:42%;aspect-ratio:auto}
+  .hero-photo img{-webkit-mask-image:linear-gradient(to right,transparent 0%,black 48%);mask-image:linear-gradient(to right,transparent 0%,black 48%)}
+}
+@media (min-width:1280px){
+  .hero-text{max-width:36rem}
+  .hero h1{font-size:6rem}
+}
 </style>
 </head>
 <body>
-
-<header class="hero">
-  <div class="wrap">
-    <h1>Morris Soccer Training</h1>
-    <p class="tag">Private and small-group soccer training for youth players.</p>
-    <p class="loc">Portland, Maine and vicinity</p>
-    <div class="btns">
-      <a class="btn primary" href="tel:2072394880">Call (207) 239-4880</a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="brand">Morris <span>Soccer</span> Training</a>
+    <div class="bar-right">
+      <nav class="nav-desktop" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-sm">Book a Session</a>
     </div>
   </div>
+  <nav class="nav-mobile" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<img class="banner" src="action.jpg" alt="Ryan Morris dribbling the ball during a Union College soccer game" width="1600" height="1067">
-
-<main>
-  <section id="about">
-    <div class="wrap">
-      <h2>About me</h2>
-      <div class="about">
-        <img src="headshot.jpg" alt="Ryan Morris in his Union College soccer jersey" width="800" height="800">
-        <div>
-          <p class="lead">I play NCAA Division III soccer and coach youth players. My training focuses on technical development, tactical understanding, position-specific skills, ball mastery, and confidence.</p>
-          <p class="lead">Before college, I played two years of soccer for the Eagles at Sandra Day O’Connor High School. I also played ECNL at Phoenix Rising for two years, earning All-Conference first-team honors, then moved up to Phoenix Rising MLS Next for my final two years.</p>
-          <a class="profile-link" href="https://unionathletics.com/sports/mens-soccer/roster/ryan-morris/39022" target="_blank" rel="noopener">View my Union Athletics profile &rarr;</a>
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-stripes" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1 class="display">Private Soccer Training in Portland, Maine</h1>
+        <p class="sub">Individual and small-group training for <span style="white-space:nowrap">ages 8-16</span>. Portland, Maine and vicinity.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-lg">Book a Session</a>
+          <a href="#services" class="btn btn-lg btn-outline">See Services</a>
         </div>
       </div>
-      <div class="stats" role="list" aria-label="College playing record">
-        <div class="stat" role="listitem"><b>29</b>games played</div>
-        <div class="stat" role="listitem"><b>24</b>games started</div>
-        <div class="stat" role="listitem"><b>2,000+</b>minutes</div>
-        <div class="stat" role="listitem"><b>1</b>goal</div>
+    </div>
+    <div class="hero-photo">
+      <img src="action.jpg" alt="Ryan Morris dribbling the ball in a Union College match" width="1600" height="1066" fetchpriority="high">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="block anchor">
+    <div class="wrap pad about-grid">
+      <img class="headshot" src="headshot.jpg" alt="Ryan Morris in his Union College jersey" width="800" height="1200" loading="lazy">
+      <div>
+        <p class="eyebrow">About the Coach</p>
+        <h2 class="display title">Ryan Morris</h2>
+
+        <h3 class="sub" style="margin-top:2.5rem">College Soccer</h3>
+        <p style="margin-top:.5rem;font-size:1.125rem;color:oklch(0.985 0 0 / 85%)">Defender, No. 4, Union College men's soccer. Sophomore.</p>
+        <dl class="stats">
+          <div class="stat"><dt>Games played</dt><dd>29</dd></div>
+          <div class="stat"><dt>Games started</dt><dd>24</dd></div>
+          <div class="stat"><dt>Minutes</dt><dd>2,000+</dd></div>
+          <div class="stat"><dt>Goal</dt><dd>1</dd></div>
+        </dl>
+        <a class="roster" href="https://unionathletics.com/sports/mens-soccer/roster/ryan-morris/39022" target="_blank" rel="noopener noreferrer">View my college roster profile</a>
+
+        <h3 class="sub" style="margin-top:3rem">Youth Soccer</h3>
+        <ol class="youth">
+          <li><h4>High School</h4><p>Two years with the Eagles at Sandra Day O'Connor High School. Team captain.</p></li>
+          <li><h4>ECNL</h4><p>Five years. All-Conference first team at Phoenix Rising.</p></li>
+          <li><h4>MLS Next</h4><p>Two years with Phoenix Rising MLS Next.</p></li>
+        </ol>
       </div>
     </div>
   </section>
 
-  <section id="coaching">
-    <div class="wrap">
-      <h2>Coaching experience</h2>
-      <ul class="plain">
-        <li>Head Coach, Seacoast Summer Camp (U8 to U14)</li>
-        <li>Assistant Coach, U13 Girls Club</li>
+  <!-- Services -->
+  <section id="services" class="block anchor">
+    <div class="wrap pad">
+      <p class="eyebrow">Services</p>
+      <h2 class="display title">Train with purpose</h2>
+      <ul class="services">
+        <li class="service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <h3>Individual Training</h3>
+          <p class="price">$40</p>
+          <p class="detail">One-on-one sessions built around your game.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+          <h3>Small Group Training</h3>
+          <p class="price">$20 per person</p>
+          <p class="detail">Train alongside a few other players.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
+          <h3>Film Review</h3>
+          <p class="price">Price varies</p>
+          <p class="detail">Usually an add-on to a session.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+          <h3>College Recruiting Advising</h3>
+          <p class="price">Price varies</p>
+          <p class="detail">Usually an add-on to a session.</p>
+        </li>
+        <li class="service video">
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+            <h3>Highlight Video Making</h3>
+            <p class="price">$50</p>
+            <p class="detail">For players building a recruiting profile. This is one I made and edited for myself during my own recruiting process.</p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/LEbZ-WEw_Oo" title="Ryan Morris season highlights, edited by Ryan Morris" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </li>
       </ul>
+      <p class="area">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Portland, Maine area, but I'm happy to meet clients near them.</span>
+      </p>
     </div>
   </section>
 
-  <section id="services">
-    <div class="wrap">
-      <h2>Services</h2>
-      <p class="lead">Position-specific training for youth players of all ages. I’m flexible on location and happy to meet near you.</p>
-      <ul class="plain services">
-        <li><span>Individual sessions</span><span class="price">$40 per session</span></li>
-        <li><span>Group sessions</span><span class="price">$20 per person</span></li>
-        <li><span>Film review</span><span class="price">Varies, usually added to a session</span></li>
-        <li><span>College recruiting advising</span><span class="price">Varies, usually added to a session</span></li>
-        <li><span>Highlight video editing</span><span class="price">$50 per video</span></li>
-      </ul>
-    </div>
-  </section>
-  <section id="highlights">
-    <div class="wrap">
-      <h2>Highlight videos</h2>
-      <p class="lead">I edit highlight videos for players building a recruiting profile. This is one I made and edited for myself during my own recruiting process.</p>
-      <div class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/LEbZ-WEw_Oo" title="Sample soccer highlight video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <!-- Contact -->
+  <section id="contact" class="block anchor">
+    <div class="wrap pad contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 class="display title">Book a session</h2>
+        <p class="contact-intro">Send an inquiry, or reach out directly.</p>
+        <ul class="rows">
+          <li class="row">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+            <span><span class="lbl">Email</span><span class="val"><a href="mailto:morris3ryan@gmail.com">morris3ryan@gmail.com</a></span></span>
+          </li>
+          <li class="row">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span>
+            <span><span class="lbl">Phone</span><span class="val"><a href="tel:+12072394880">(207) 239-4880</a></span></span>
+          </li>
+          <li class="row">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><span class="lbl">Service area</span><span class="val">Portland, ME and vicinity</span></span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <form id="inquiry-form" novalidate>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input type="text" id="f-name" name="name" autocomplete="name" maxlength="100">
+            <p class="err" id="err-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" inputmode="email" autocomplete="email" maxlength="255">
+            <p class="err" id="err-email"></p>
+          </div>
+          <div class="phone-age">
+            <div class="field">
+              <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+              <input type="tel" id="f-phone" name="phone" inputmode="tel" autocomplete="tel" maxlength="30">
+            </div>
+            <div class="field">
+              <label for="f-age">Player age</label>
+              <input type="text" id="f-age" name="playerAge" inputmode="numeric" maxlength="2">
+            </div>
+          </div>
+          <p class="err" id="err-phone" style="margin-top:-.75rem"></p>
+          <p class="err" id="err-playerAge" style="margin-top:-.75rem"></p>
+          <div class="field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="5" maxlength="1000"></textarea>
+            <p class="err" id="err-message"></p>
+          </div>
+          <!-- Hidden from people; catches automated spam. -->
+          <div class="hp" aria-hidden="true">
+            <label for="f-gotcha">Leave this empty</label>
+            <input type="text" id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button type="submit" class="btn btn-block" id="submit-btn">Send Inquiry</button>
+        </form>
+
+        <div class="sent" id="sent" role="status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3>Message sent</h3>
+          <p>Thanks for reaching out. Your inquiry has been received.</p>
+          <button type="button" class="btn btn-outline" id="again-btn">Send another message</button>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Book a session</h2>
-    <p>Call or email to ask about availability and rates.</p>
-    <p style="margin-top:16px"><a href="tel:2072394880">(207) 239-4880</a><br>
-    <a href="mailto:morris3ryan@gmail.com">morris3ryan@gmail.com</a></p>
-    <small>&copy; Morris Soccer Training</small>
-  </div>
+<footer>
+  <div class="wrap">&copy; <span id="year">2026</span> Morris Soccer Training</div>
 </footer>
 
+<script>
+(function () {
+  // Formspree endpoint. For a new client site, replace this with their own form URL.
+  var ENDPOINT = "https://formspree.io/f/mdegqgdo";
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  var form = document.getElementById("inquiry-form");
+  var sent = document.getElementById("sent");
+  var btn = document.getElementById("submit-btn");
+  var formError = document.getElementById("form-error");
+  var FRIENDLY = "We couldn't send your message. Please try again.";
+
+  var fields = ["name", "email", "phone", "playerAge", "message"];
+
+  function el(name) { return form.elements[name]; }
+  function setError(name, msg) {
+    var p = document.getElementById("err-" + name);
+    var input = el(name);
+    if (p) p.textContent = msg || "";
+    if (input) {
+      if (msg) { input.setAttribute("aria-invalid", "true"); input.setAttribute("aria-describedby", "err-" + name); }
+      else { input.removeAttribute("aria-invalid"); input.removeAttribute("aria-describedby"); }
+    }
+  }
+
+  function validate(v) {
+    var e = {};
+    if (!v.name) e.name = "Please enter your name";
+    else if (v.name.length > 100) e.name = "Name must be under 100 characters";
+
+    if (!v.email) e.email = "Please enter your email";
+    else if (v.email.length > 255) e.email = "Email must be under 255 characters";
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) e.email = "Please enter a valid email";
+
+    if (v.phone && !/^[0-9+().\-\s]{7,30}$/.test(v.phone)) e.phone = "Please enter a valid phone number";
+
+    if (!v.playerAge) e.playerAge = "Please enter the player's age";
+    else if (!/^\d{1,2}$/.test(v.playerAge) || Number(v.playerAge) < 3) e.playerAge = "Please enter the player's age as a number";
+
+    if (!v.message) e.message = "Please add a short message";
+    else if (v.message.length > 1000) e.message = "Message must be under 1000 characters";
+    return e;
+  }
+
+  form.addEventListener("input", function (ev) {
+    var n = ev.target.name;
+    if (fields.indexOf(n) !== -1) setError(n, "");
+  });
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    formError.textContent = "";
+
+    var values = {};
+    fields.forEach(function (n) { values[n] = el(n).value.trim(); });
+
+    var errors = validate(values);
+    fields.forEach(function (n) { setError(n, errors[n]); });
+    if (Object.keys(errors).length) {
+      var first = fields.filter(function (n) { return errors[n]; })[0];
+      el(first).focus();
+      return;
+    }
+
+    // A bot filled the hidden field: pretend success, send nothing.
+    if (el("_gotcha").value !== "") { showSent(); return; }
+
+    btn.disabled = true;
+    btn.textContent = "Sending\u2026";
+
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(values)
+    }).then(function (res) {
+      if (res.ok) { showSent(); form.reset(); }
+      else { formError.textContent = FRIENDLY; }
+    }).catch(function () {
+      formError.textContent = FRIENDLY;
+    }).then(function () {
+      btn.disabled = false;
+      btn.textContent = "Send Inquiry";
+    });
+  });
+
+  function showSent() { form.style.display = "none"; sent.style.display = "flex"; }
+  document.getElementById("again-btn").addEventListener("click", function () {
+    sent.style.display = "none"; form.style.display = "grid";
+  });
+})();
+</script>
 </body>
 </html>
