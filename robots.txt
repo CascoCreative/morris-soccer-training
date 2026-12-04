@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morris-soccer-training.morrissportssites.workers.dev/sitemap.xml

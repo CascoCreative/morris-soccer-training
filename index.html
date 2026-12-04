@@ -8,13 +8,47 @@
 <meta property="og:title" content="Morris Soccer Training | Portland, Maine">
 <meta property="og:description" content="Private individual and small-group soccer training for ages 8-16 in Portland, Maine and nearby areas.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="action.jpg">
+<meta property="og:url" content="https://morris-soccer-training.morrissportssites.workers.dev/">
+<meta property="og:image" content="https://morris-soccer-training.morrissportssites.workers.dev/action.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ryan Morris dribbling the ball in a Union College match">
+<link rel="canonical" href="https://morris-soccer-training.morrissportssites.workers.dev/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1a1213">
+<link rel="preload" href="fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="hero-phone.webp" as="image" media="(max-width:639px)">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Morris Soccer Training",
+  "description": "Private individual and small-group soccer training for ages 8-16 in Portland, Maine and nearby areas.",
+  "url": "https://morris-soccer-training.morrissportssites.workers.dev/",
+  "image": "https://morris-soccer-training.morrissportssites.workers.dev/action.jpg",
+  "telephone": "+1-207-239-4880",
+  "email": "morris3ryan@gmail.com",
+  "founder": {"@type": "Person", "name": "Ryan Morris"},
+  "areaServed": {"@type": "City", "name": "Portland", "containedInPlace": {"@type": "State", "name": "Maine"}},
+  "priceRange": "$20-$50",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Individual Training"}, "price": "40", "priceCurrency": "USD"},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Small Group Training"}, "price": "20", "priceCurrency": "USD"},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Highlight Video Making"}, "price": "50", "priceCurrency": "USD"},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Film Review"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "College Recruiting Advising"}}
+  ]
+}
+</script>
 <style>
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
 :root{
   color-scheme:dark;
   --bg:oklch(0.13 0.008 20);
@@ -60,7 +94,10 @@ ul,ol{padding:0;list-style:none}
 /* Header */
 header{position:sticky;top:0;z-index:50;background:oklch(0.13 0.008 20 / 95%);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border-bottom:1px solid var(--border)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;height:3.5rem}
-.brand{font-family:var(--display);font-size:1.25rem;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand{font-family:var(--display);font-size:1.25rem;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.xs-hide{display:none}
+@media (min-width:380px){.xs-hide{display:inline}}
+@media (max-width:359px){.brand{font-size:1.125rem}}
 .brand span{color:var(--maroon-bright)}
 .bar-right{display:flex;align-items:center;gap:1.5rem;flex-shrink:0}
 .nav-desktop{display:none;gap:1.5rem}
@@ -77,8 +114,9 @@ header{position:sticky;top:0;z-index:50;background:oklch(0.13 0.008 20 / 95%);ba
 .hero h1{font-size:3.25rem;text-wrap:balance}
 .hero p.sub{margin-top:1.25rem;font-size:1.125rem;color:oklch(0.985 0 0 / 85%)}
 .hero-actions{margin-top:2rem;display:flex;flex-direction:column;gap:.75rem}
-.hero-photo{position:relative;aspect-ratio:3/2}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:38% center;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 30%);mask-image:linear-gradient(to bottom,transparent 0%,black 30%)}
+.hero-photo{position:relative;aspect-ratio:1/1;max-height:30rem;width:100%}
+.hero-photo picture{display:block;width:100%;height:100%}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 22%);mask-image:linear-gradient(to bottom,transparent 0%,black 22%)}
 
 /* Sections */
 section.block{border-top:1px solid var(--border)}
@@ -148,7 +186,17 @@ input[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--destruct
 .sent .btn{height:2.5rem;padding:0 1rem;font-size:1rem}
 
 footer{border-top:1px solid var(--border);background:var(--card)}
-footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.875rem;color:var(--muted)}
+footer .wrap{padding-top:2.5rem;padding-bottom:2rem;font-size:.9375rem;color:var(--muted)}
+.foot-grid{display:grid;gap:1.25rem}
+.foot-name{font-family:var(--display);font-size:1.5rem;font-weight:800;text-transform:uppercase;letter-spacing:-.025em;color:var(--fg)}
+.foot-name span{color:var(--maroon-bright)}
+.foot-links{display:grid;gap:.25rem}
+.foot-links a{display:inline-block;padding:.5rem 0;text-decoration:none}
+.foot-links a:hover{color:var(--fg);text-decoration:underline}
+.foot-base{margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;font-size:.875rem}
+.foot-base a{text-decoration:underline;text-underline-offset:3px}
+.foot-base a:hover{color:var(--fg)}
+@media (min-width:640px){.foot-grid{grid-template-columns:1fr auto;align-items:center}.foot-links{grid-auto-flow:column;gap:1.75rem}}
 
 /* Tablet and up */
 @media (min-width:640px){
@@ -158,6 +206,8 @@ footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.8
   .hero h1{font-size:4.5rem}
   .hero p.sub{font-size:1.25rem}
   .hero-actions{flex-direction:row}
+  .hero-photo{aspect-ratio:3/2;max-height:none}
+  .hero-photo img{object-position:38% center}
   .pad{padding-top:6rem;padding-bottom:6rem}
   h2.title{font-size:3.75rem}
   .stats{grid-template-columns:repeat(4,1fr)}
@@ -198,7 +248,7 @@ footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.8
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a href="#contact" class="btn btn-sm">Book a Session</a>
+      <a href="#contact" class="btn btn-sm">Book<span class="xs-hide">&nbsp;a Session</span></a>
     </div>
   </div>
   <nav class="nav-mobile" aria-label="Sections">
@@ -223,7 +273,10 @@ footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.8
       </div>
     </div>
     <div class="hero-photo">
-      <img src="action.jpg" alt="Ryan Morris dribbling the ball in a Union College match" width="1600" height="1066" fetchpriority="high">
+      <picture>
+        <source media="(max-width:639px)" srcset="hero-phone.webp" width="800" height="840">
+        <img src="hero.webp" alt="Ryan Morris dribbling the ball in a Union College match" width="1600" height="1066" fetchpriority="high">
+      </picture>
     </div>
   </section>
 
@@ -276,14 +329,14 @@ footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.8
         <li class="service">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
           <h3>Film Review</h3>
-          <p class="price">Price varies</p>
-          <p class="detail">Usually an add-on to a session.</p>
+          <p class="price">Add-on</p>
+          <p class="detail">Usually added to a session. Price varies, so ask when you book.</p>
         </li>
         <li class="service">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
           <h3>College Recruiting Advising</h3>
-          <p class="price">Price varies</p>
-          <p class="detail">Usually an add-on to a session.</p>
+          <p class="price">Add-on</p>
+          <p class="detail">Usually added to a session. Price varies, so ask when you book.</p>
         </li>
         <li class="service video">
           <div>
@@ -377,7 +430,22 @@ footer .wrap{padding-top:2rem;padding-bottom:2rem;text-align:center;font-size:.8
 </main>
 
 <footer>
-  <div class="wrap">&copy; <span id="year">2026</span> Morris Soccer Training</div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">Morris <span>Soccer</span> Training</p>
+        <p style="margin-top:.25rem">Private soccer training. Portland, Maine and vicinity.</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+12072394880">(207) 239-4880</a>
+        <a href="mailto:morris3ryan@gmail.com">morris3ryan@gmail.com</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="year">2026</span> Morris Soccer Training</span>
+      <span>Site by <a href="https://cascocreative.com" target="_blank" rel="noopener">Casco Creative</a></span>
+    </div>
+  </div>
 </footer>
 
 <script>
